@@ -4,13 +4,13 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import lombok.extern.slf4j.Slf4j;
 import org.pestov.testargus.dtos.response.BaseTaskResponseDto;
 import org.pestov.testargus.dtos.response.EmployeeTransferTaskResponseDto;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 import org.pestov.testargus.models.Task;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;
 
-import static org.pestov.testargus.entities.TaskType.EMPLOYEE_TRANSFER;
+import static org.pestov.testargus.enums.TaskType.EMPLOYEE_TRANSFER;
 
 @Service
 @Slf4j

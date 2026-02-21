@@ -4,14 +4,14 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import lombok.extern.slf4j.Slf4j;
 import org.pestov.testargus.dtos.response.BaseTaskResponseDto;
 import org.pestov.testargus.dtos.response.GroupStatusTaskResponseDto;
-import org.pestov.testargus.entities.GroupStatus;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.GroupStatus;
+import org.pestov.testargus.enums.TaskType;
 import org.pestov.testargus.models.Task;
 import org.springframework.stereotype.Service;
 
 import java.util.Map;
 
-import static org.pestov.testargus.entities.TaskType.GROUP_STATUS_UPDATE;
+import static org.pestov.testargus.enums.TaskType.GROUP_STATUS_UPDATE;
 
 @Service
 @Slf4j

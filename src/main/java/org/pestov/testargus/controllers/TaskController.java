@@ -13,6 +13,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import javax.validation.Valid;
 import java.util.List;
 
 import static org.springframework.http.HttpStatus.*;
@@ -28,7 +29,7 @@ public class TaskController {
     }
 
     @PostMapping
-    public ResponseEntity<BaseTaskResponseDto> createTask(@RequestBody BaseTaskRequestDto request) {
+    public ResponseEntity<BaseTaskResponseDto> createTask(@Valid @RequestBody BaseTaskRequestDto request) {
         try {
             BaseTaskResponseDto dto = taskService.create(request);
 

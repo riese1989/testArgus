@@ -1,7 +1,7 @@
 package org.pestov.testargus.models;
 
 import lombok.Data;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 
 import javax.persistence.Column;
 import javax.persistence.Entity;

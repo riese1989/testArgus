@@ -3,7 +3,7 @@ package org.pestov.testargus.dtos.response;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 import lombok.experimental.SuperBuilder;
-import org.pestov.testargus.entities.GroupStatus;
+import org.pestov.testargus.enums.GroupStatus;
 
 @Data
 @SuperBuilder

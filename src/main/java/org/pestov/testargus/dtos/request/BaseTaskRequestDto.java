@@ -6,8 +6,10 @@ import com.fasterxml.jackson.annotation.JsonSubTypes;
 import com.fasterxml.jackson.annotation.JsonTypeInfo;
 import lombok.Data;
 import lombok.Getter;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 
+import javax.validation.constraints.Future;
+import javax.validation.constraints.NotNull;
 import java.time.LocalDateTime;
 
 @Data
@@ -24,10 +26,11 @@ import java.time.LocalDateTime;
         @JsonSubTypes.Type(value = NotificationTaskRequestDto.class, name = "NOTIFICATION")
 })
 public abstract class BaseTaskRequestDto {
-    @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
-    private Long id;
+    @NotNull
     @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     private TaskType type;
+
+    @Future
     @JsonProperty(access = JsonProperty.Access.WRITE_ONLY)
     @JsonFormat(shape = JsonFormat.Shape.STRING, pattern = "yyyy-MM-dd'T'HH:mm:ss")
     private LocalDateTime executionDate;

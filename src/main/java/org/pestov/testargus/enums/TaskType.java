@@ -1,4 +1,4 @@
-package org.pestov.testargus.entities;
+package org.pestov.testargus.enums;
 
 public enum TaskType {
     EMPLOYEE_TRANSFER,

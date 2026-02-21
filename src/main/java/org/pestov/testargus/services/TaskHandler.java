@@ -3,7 +3,7 @@ package org.pestov.testargus.services;
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import org.pestov.testargus.dtos.response.BaseTaskResponseDto;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 import org.pestov.testargus.models.Task;
 
 import java.util.Map;

@@ -4,14 +4,14 @@ import com.fasterxml.jackson.core.JsonProcessingException;
 import lombok.extern.slf4j.Slf4j;
 import org.pestov.testargus.dtos.response.BaseTaskResponseDto;
 import org.pestov.testargus.dtos.response.NotificationTaskResponseDto;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 import org.pestov.testargus.models.Task;
 import org.springframework.stereotype.Service;
 
 import java.time.format.DateTimeFormatter;
 import java.util.Map;
 
-import static org.pestov.testargus.entities.TaskType.NOTIFICATION;
+import static org.pestov.testargus.enums.TaskType.NOTIFICATION;
 
 @Service
 @Slf4j

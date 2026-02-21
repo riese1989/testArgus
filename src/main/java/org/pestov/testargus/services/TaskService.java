@@ -6,12 +6,11 @@ import com.fasterxml.jackson.datatype.jsr310.JavaTimeModule;
 import lombok.extern.slf4j.Slf4j;
 import org.pestov.testargus.dtos.request.BaseTaskRequestDto;
 import org.pestov.testargus.dtos.response.BaseTaskResponseDto;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 import org.pestov.testargus.models.Task;
 import org.pestov.testargus.repositories.TaskRepository;
 import org.springframework.stereotype.Service;
 
-import java.time.Clock;
 import java.time.LocalDateTime;
 import java.util.List;
 import java.util.Map;
@@ -70,9 +69,9 @@ public class TaskService {
     }
 
     public void executeTasks() {
-        LocalDateTime minuteAgo = LocalDateTime.now(Clock.systemUTC()).minusMinutes(1);
+        LocalDateTime minuteAgo = LocalDateTime.now().minusMinutes(1);
 
-        taskRepository.findAllByExecutionDateAfter(minuteAgo).forEach(task -> {
+        taskRepository.findAllByExecutionDateBetween(minuteAgo).forEach(task -> {
             TaskHandler handler = getHandler(task.getType());
             try {
                 handler.executeTask(task);

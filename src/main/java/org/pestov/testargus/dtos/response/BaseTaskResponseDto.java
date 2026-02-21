@@ -2,7 +2,7 @@ package org.pestov.testargus.dtos.response;
 
 import lombok.Data;
 import lombok.experimental.SuperBuilder;
-import org.pestov.testargus.entities.TaskType;
+import org.pestov.testargus.enums.TaskType;
 
 import java.time.LocalDateTime;
 
